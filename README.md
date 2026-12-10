@@ -30,7 +30,7 @@ Ensure you have the following installed on your machine:
 1. Clone the repository:
 
    ```console
-   git clone https://github.com/cardano-foundation/veridian-docs.git
+   git clone https://github.com/veridian-id/veridian-docs.git
    cd veridian-docs
    ```
 
