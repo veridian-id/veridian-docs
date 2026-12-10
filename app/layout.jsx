@@ -19,7 +19,7 @@ export const metadata = {
 
 const currentYear = new Date().getFullYear();
 
-const footer = <Footer>
+const footer = <Footer key="footer">
 <a href={WEBPAGE_URL} target="_blank" rel="noopener noreferrer">
   {`© ${currentYear} Veridian`}
 </a>
@@ -31,7 +31,7 @@ export default async function RootLayout({ children }) {
       <Head>{}</Head>
       <body>
         <Layout
-          navbar={<NavbarWithThemeLogo />}
+          navbar={<NavbarWithThemeLogo key="navbar" />}
           pageMap={await getPageMap()}
           docsRepositoryBase={DOCUMENTATION_GITHUB_REPO_URL + "/tree/main"}
           footer={footer}
