@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Veridian Documentation",
-    short_name: "Veridian Docs",
+    short_name: "Veridian Open Source",
     description:
       "Documentation for Veridian",
     start_url: "/",
