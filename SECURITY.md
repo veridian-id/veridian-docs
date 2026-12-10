@@ -2,7 +2,7 @@
 
 ## Reporting a Vulnerability
 
-The Veridian Wallet | Cardano Foundation project takes security seriously. We appreciate your efforts in disclosing any potential vulnerabilities responsibly.
+The Veridian Wallet project takes security seriously. We appreciate your efforts in disclosing any potential vulnerabilities responsibly.
 
 If you have discovered a security vulnerability within this project, please report it to us as soon as possible. We encourage responsible disclosure and kindly ask you to follow the guidelines outlined below.
 
@@ -28,4 +28,4 @@ To ensure that the security vulnerability is properly addressed, we request that
 
 We believe in recognizing the valuable contributions of the security community and are open to acknowledging those who responsibly disclose vulnerabilities. If you would like to be acknowledged for your responsible disclosure, please let us know when reporting the vulnerability. However, we respect your privacy and will not disclose any personal information without your explicit consent.
 
-Thank you for helping us ensure the security of the Veridian Wallet | Cardano Foundation project and the broader Cardano ecosystem. Your efforts are greatly appreciated.
+Thank you for helping us ensure the security of the Veridian Wallet project and the broader Cardano ecosystem. Your efforts are greatly appreciated.

@@ -4,8 +4,8 @@ import { useState, useEffect } from "react";
 import { Navbar } from "nextra-theme-docs";
 import Image from "next/image";
 import { useTheme } from "next-themes";
-import VeridianDocsLogoLight from "../../utils/icons/VeridianDocsLogoLight.svg";
-import VeridianDocsLogoDark from "../../utils/icons/VeridianDocsLogoDark.svg";
+import VeridianOpenSourceLogoLight from "../../utils/icons/VeridianOpenSourceLogoLight.svg";
+import VeridianOpenSourceLogoDark from "../../utils/icons/VeridianOpenSourceLogoDark.svg";
 import { VERIDIAN_GITHUB_REPO_URL, DISCORD_URL } from "../../utils/constants";
 
 const NavbarWithThemeLogo = () => {
@@ -20,7 +20,7 @@ const NavbarWithThemeLogo = () => {
     return null;
   }
 
-  const logo = theme === "dark" ? VeridianDocsLogoDark : VeridianDocsLogoLight;
+  const logo = theme === "dark" ? VeridianOpenSourceLogoDark : VeridianOpenSourceLogoLight;
 
   return (
     <Navbar
@@ -28,7 +28,7 @@ const NavbarWithThemeLogo = () => {
         <div style={{ display: "flex", alignItems: "center", height: "100%" }}>
           <Image
             src={logo}
-            alt="Veridian Logo"
+            alt="Veridian Open Source Logo"
             height={40}
             style={{ objectFit: "contain" }}
           />

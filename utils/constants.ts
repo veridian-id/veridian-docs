@@ -2,9 +2,9 @@ const VERIDIAN_DOMAIN = "veridian.id";
 const WEBPAGE_URL = "https://www." + VERIDIAN_DOMAIN;
 const DOCUMENTATION_URL = "https://www.docs." + VERIDIAN_DOMAIN;
 const VERIDIAN_GITHUB_REPO_URL =
-  "https://github.com/cardano-foundation/veridian-wallet";
+  "https://github.com/veridian-id/veridian-wallet";
 const DOCUMENTATION_GITHUB_REPO_URL =
-  "https://github.com/cardano-foundation/veridian-docs";
+  "https://github.com/veridian-id/veridian-docs";
 const DISCORD_URL = "https://discord.gg/Wh25yBqwpz";
 
 export {

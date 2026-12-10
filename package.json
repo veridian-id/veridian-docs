@@ -3,7 +3,7 @@
   "description": "Documentation site for Veridian",
   "repository": {
     "type": "git",
-    "url": "https://github.com/cardano-foundation/veridian-docs.git"
+    "url": "https://github.com/veridian-id/veridian-docs.git"
   },
   "scripts": {
     "dev": "next",

@@ -1,12 +1,12 @@
 <div align="center">
    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="utils/icons/VeridianDocsLogoDark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="utils/icons/VeridianDocsLogoLight.svg">
-      <img alt="Veridian Docs" src="utils/icons/VeridianDocsLogoDark.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="utils/icons/VeridianOpenSourceLogoDark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="utils/icons/VeridianOpenSourceLogoLight.svg">
+      <img alt="Veridian Open Source" src="utils/icons/VeridianOpenSourceLogoDark.svg">
    </picture>
 
    <hr />
-   <h1 align="center" style="border-bottom: none">Veridian Docs</h1>
+   <h1 align="center" style="border-bottom: none">Veridian Open Source</h1>
 
    [![CC BY 4.0][cc-by-shield]][cc-by]
    ![Discord](https://img.shields.io/discord/1022471509173882950)
@@ -30,7 +30,7 @@ Ensure you have the following installed on your machine:
 1. Clone the repository:
 
    ```console
-   git clone https://github.com/cardano-foundation/veridian-docs.git
+   git clone https://github.com/veridian-id/veridian-docs.git
    cd veridian-docs
    ```
 
